@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TasK 1</title>
+    <link rel="stylesheet" href="form.css">
+</head>
+<body>
+    <div class="auth-wrapper">
+        <div class="form-container">
+            
+            <div class="form-content login-form">
+                <h2>Login</h2>
+                <form>
+                    <div class="input-field">
+                        <input type="text" required>
+                        <label>Username or Email</label>
+                    </div>
+                    <div class="input-field">
+                        <input type="password" required>
+                        <label>Password</label>
+                    </div>
+                    <div class="forgot-pass">
+                        <a href="#">Forgot Password?</a>
+                    </div>
+                    <button type="submit" class="submit-btn">Login</button>
+                    <div class="member-link">
+                        Not a member? <span class="signup-link">Signup now</span>
+                    </div>
+                </form>
+            </div>
+
+            <div class="form-content signup-form">
+                <h2>Create Account</h2>
+                <form>
+                    <div class="input-field">
+                        <input type="text" required>
+                        <label>Full Name</label>
+                    </div>
+                    <div class="input-field">
+                        <input type="email" required>
+                        <label>Email Address</label>
+                    </div>
+                    <div class="input-field">
+                        <input type="password" required>
+                        <label>Password</label>
+                    </div>
+                    <div class="input-field" >
+                        <input type="password" required>
+                        <label " >Confirm Password</label>
+                    </div>
+                    <button type="submit" class="submit-btn" style="margin-top: 5px;>Register</button>
+                    <div class="member-link">
+                        Already have an account? <span class="login-link">Login here</span>
+                    </div>
+                </form>
+            </div>
+
+        </div>
+    </div>
+
+    <script>
+        const wrapper = document.querySelector('.auth-wrapper');
+        const signupBtn = document.querySelector('.signup-link');
+        const loginBtn = document.querySelector('.login-link');
+
+        signupBtn.addEventListener('click', () => {
+            wrapper.classList.add('active');
+        });
+
+        loginBtn.addEventListener('click', () => {
+            wrapper.classList.remove('active');
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,124 @@
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #fdf2f2; /* Light background color */
+}
+
+/* Header Styling */
+.main-header {
+    background-color: #f8c8dc; /* Soft Pink from your image */
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    border-bottom: 2px solid #e0a0bb;
+}
+
+.logo img {
+    height: 60px;
+    margin-right: 20px;
+}
+
+.site-title h1 {
+    font-size: 2.5rem;
+    color: #4a4a4a;
+    font-weight: bold;
+}
+
+/* Navbar Styling */
+.navbar {
+    background-color: #d19a86; /* Brownish tone from image */
+    display: flex;
+    justify-content: space-around;
+    padding: 10px 0;
+    border-top: 1px solid #b57a64;
+    border-bottom: 1px solid #b57a64;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 8px 20px;
+    transition: 0.3s;
+}
+
+.navbar a:hover, .navbar a.active {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 5px;
+}
+
+/* Main Content Layout */
+.container {
+    display: flex;
+    flex-wrap: wrap; /* Allows wrapping on mobile */
+    padding: 20px;
+}
+
+/* Sidebar */
+.sidebar {
+    flex: 1;
+    min-width: 200px;
+    background-color: #fcfcfc;
+    padding: 20px;
+    border: 1px solid #ddd;
+    margin-right: 20px;
+    border-radius: 8px;
+    height: fit-content;
+}
+
+.sidebar h3 {
+    border-bottom: 2px solid #d19a86;
+    margin-bottom: 15px;
+    padding-bottom: 5px;
+}
+
+/* Gallery Grid */
+.gallery-grid {
+    flex: 4;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.gallery-item {
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+    height: 200px;
+}
+
+.gallery-item:hover {
+    transform: scale(1.05);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+    .sidebar {
+        margin-right: 0;
+        margin-bottom: 20px;
+    }
+    .navbar {
+        flex-direction: column;
+        align-items: center;
+    }
+    .navbar a {
+        padding: 10px;
+    }
+}
